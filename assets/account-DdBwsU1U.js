@@ -1,1 +1,0 @@
-import{i as e}from"./LocaleProvider-oS0I1w00.js";async function t(t){let{data:n,error:r}=await e.from(`users`).select(`account_id`).eq(`id`,t).maybeSingle();if(r)throw r;return n?.account_id}export{t};
